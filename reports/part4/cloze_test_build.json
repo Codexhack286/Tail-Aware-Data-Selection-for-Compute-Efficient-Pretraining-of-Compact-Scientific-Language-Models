@@ -1,0 +1,104 @@
+{
+  "split": "test",
+  "settings": {
+    "split": "test",
+    "per_group": 1000,
+    "k": 2,
+    "min_spec": 3.0,
+    "min_cat_df": 5,
+    "min_len": 5,
+    "min_prefix_words": 15,
+    "dup_cos": 0.5,
+    "train_limit": null,
+    "seed": 42
+  },
+  "items": 3000,
+  "skipped": {
+    "no_target": 519,
+    "no_distractors": 2,
+    "no_retrieval": 0
+  },
+  "items_by_group": {
+    "head": 1000,
+    "mid": 1000,
+    "tail": 1000
+  },
+  "categories_by_group": {
+    "head": 6,
+    "mid": 28,
+    "tail": 84
+  },
+  "gold_in_retrieved_context_by_group": {
+    "head": 0.218,
+    "mid": 0.256,
+    "tail": 0.29
+  },
+  "examples": [
+    {
+      "group": "head",
+      "category": "cs.CL",
+      "candidates": [
+        " interlocutor",
+        " latin",
+        " health-related",
+        " textualized"
+      ],
+      "prefix_end": "ations with the referent image further improves the fusion model performance. % In a comparison with human interaction data, we further see pragmatic effects of"
+    },
+    {
+      "group": "head",
+      "category": "cs.CV",
+      "candidates": [
+        " spatial",
+        " fine-grained",
+        " vision",
+        " object"
+      ],
+      "prefix_end": "or bidirectional translation between SC and FC. This approach leverages the CycleGAN architecture, incorporating convolutional layers to effectively capture the"
+    },
+    {
+      "group": "mid",
+      "category": "cs.NE",
+      "candidates": [
+        " evolve",
+        " connections",
+        " living",
+        " multilayer"
+      ],
+      "prefix_end": " tedious work of manually designing CNNs. In this paper, a new hybrid differential evolution (DE) algorithm with a newly added crossover operator is proposed to"
+    },
+    {
+      "group": "mid",
+      "category": "quant-ph",
+      "candidates": [
+        " near-term",
+        " perceptrons",
+        " lattices",
+        " electromagnetic"
+      ],
+      "prefix_end": "owing it is polynomially worse than if one can make fully-entangled measurements. While we now have a fairly complete picture of the rates for such tasks in the"
+    },
+    {
+      "group": "tail",
+      "category": "physics.chem-ph",
+      "candidates": [
+        " structures",
+        " density",
+        " physical",
+        " physics"
+      ],
+      "prefix_end": "descriptors. Unfortunately, the lower rungs on this hierarchy (two, three, four-neighbor clusters) were found to be incomplete, with symmetry-unrelated pairs of"
+    },
+    {
+      "group": "tail",
+      "category": "cs.CE",
+      "candidates": [
+        " particle",
+        " plasticity",
+        " compounds",
+        " trading"
+      ],
+      "prefix_end": "uling optimization approach is proposed to enhance port efficiency by reducing average wait time and turnaround time. The proposed approach consists of enhanced"
+    }
+  ]
+}

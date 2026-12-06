@@ -34,3 +34,8 @@ unsloth_compiled_cache/
 /data/title_sft_v1/train.jsonl
 /data/title_sft_v1/val.jsonl
 /data/title_sft_v1/report.json
+
+# Part 4 large intermediates and archive
+/data/part4/
+/part4_results.zip
+~$*.docx

@@ -1,4 +1,4 @@
-# Tail-Aware Data Selection for Compact Scientific LMs
+# Tail-Aware Scientific Language Model Training
 
 This project tests how the mix of scientific papers affects next-token prediction under a fixed training budget. It includes a compact Transformer trained from scratch, a SmolLM2 continued-pretraining comparison, and the local TailLab demo.
 

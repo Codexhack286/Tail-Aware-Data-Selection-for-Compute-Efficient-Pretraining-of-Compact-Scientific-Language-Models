@@ -8,7 +8,7 @@
 > Statements below such as "not modified" or "until fixed" describe the state at
 > the time of the investigation and are retained as historical evidence.
 
-**Scope:** Parts 1–3 of *Tail-Aware Data Selection for Compute-Efficient Pretraining of Compact Scientific Language Models*.
+**Scope:** Parts 1–3 of *Tail-Aware Scientific Language Model Training*.
 
 **Constraint compliance:** no retraining, no checkpoint overwrite, no corpus/tokenizer/preprocessing change, no training-pipeline change. `src/generate.py` was inspected but **not modified at the time of this investigation**. Only diagnostic code was replaced/added.
 

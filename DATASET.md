@@ -1,6 +1,6 @@
 # DATASET.md: Part 1 Corpus Report
 
-**Project:** Tail-Aware Data Selection for Compute-Efficient Pretraining of Compact Scientific Language Models
+**Project:** Tail-Aware Scientific Language Model Training
 **Stage:** Part 1, corpus collection and analysis (complete, pending items listed in section 10)
 **Report date:** 2026-10-25
 

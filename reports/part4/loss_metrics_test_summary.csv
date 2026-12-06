@@ -1,0 +1,3 @@
+family,strategy,overall_mean,overall_std,head_mean,head_std,mid_mean,mid_std,tail_mean,tail_std,macro_category_mean,macro_category_std,macro_tail_mean,macro_tail_std,worst_group_mean,worst_group_std,overall_per_word_mean,overall_per_word_std,tail_per_word_mean,tail_per_word_std
+custom,random,3.64992393181205,,3.6051483795117663,,3.741608513380685,,3.9506495222261444,,3.8557095306134133,,3.966370501942761,,3.9506495222261444,,4.941800403317931,,5.429763938335942,
+custom,tail_aware,3.66360953115088,,3.638480079656874,,3.708087209507995,,3.862749281653763,,3.7900912559137288,,3.8750885958271657,,3.862749281653763,,4.960329967658385,,5.308954042710974,

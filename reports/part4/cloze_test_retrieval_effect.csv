@@ -1,0 +1,7 @@
+family,strategy,group,closed,control,rag,rag_minus_closed,rag_minus_control
+custom,random,head,0.715,0.713,0.718,0.003,0.005
+custom,random,mid,0.696,0.695,0.69,-0.006,-0.005
+custom,random,tail,0.668,0.657,0.662,-0.006,0.005
+custom,tail_aware,head,0.701,0.711,0.707,0.006,-0.004
+custom,tail_aware,mid,0.72,0.703,0.708,-0.012,0.005
+custom,tail_aware,tail,0.697,0.695,0.696,-0.001,0.001

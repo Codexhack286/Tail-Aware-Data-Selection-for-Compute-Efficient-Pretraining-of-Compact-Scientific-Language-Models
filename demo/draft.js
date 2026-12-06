@@ -26,7 +26,7 @@ fetch('/api/draft/status').then(response => response.json()).then(data => {
 }).catch(() => { byId('draft_model_status').textContent = 'Could not check model availability.'; });
 const examples = {
   tail_study: {
-    title: 'Tail-Aware Data Selection for Compact Scientific Language Models',
+    title: 'Tail-Aware Scientific Language Model Training',
     problem: 'Scientific corpora contain many papers from popular fields and fewer papers on specialized topics. This imbalance can leave a small language model with limited exposure to rare topics during pretraining.',
     method: 'Compare random and tail-aware data selection for continued pretraining of SmolLM2-135M. Each run starts from the same base checkpoint, uses seed 42, and processes approximately 60 million training tokens. Measure next-token loss overall and separately for head, middle, and tail topics on the same validation split.',
     results: 'Tail-aware selection lowered tail validation loss from 3.0216 to 2.9892. Overall loss rose from 2.8568 to 2.8691, and head loss rose from 2.8383 to 2.8596.',

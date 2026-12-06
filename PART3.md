@@ -1,6 +1,6 @@
 # PART3.md: Compact Transformer Training
 
-**Project:** Tail-Aware Data Selection for Compute-Efficient Pretraining of Compact Scientific Language Models
+**Project:** Tail-Aware Scientific Language Model Training
 **Stage:** Part 3, completed model training and validation
 **Input:** Part 2 token files in `data/subsets/`
 

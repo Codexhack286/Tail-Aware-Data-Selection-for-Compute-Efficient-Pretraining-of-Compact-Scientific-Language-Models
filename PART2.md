@@ -1,6 +1,6 @@
 # PART2.md: Data Selection and Tokenization
 
-**Project:** Tail-Aware Data Selection for Compute-Efficient Pretraining of Compact Scientific Language Models
+**Project:** Tail-Aware Scientific Language Model Training
 **Stage:** Part 2, data selection and tokenization (complete; decisions for the team in section 10)
 **Input:** Part 1 splits (`data/processed/*.parquet`, also on Kaggle `vroomvroom2006/processedryan`)
 

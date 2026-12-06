@@ -11,7 +11,7 @@ from pydantic import BaseModel, Field
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'src'))
-app = FastAPI(title='TailLab')
+app = FastAPI(title='Tail-Aware Scientific Language Model Training')
 
 DRAFT_ENGINES = {
     'model': ('17M Transformer (V3)', 'runs/draft_sft_v3/ckpt_best.pt'),

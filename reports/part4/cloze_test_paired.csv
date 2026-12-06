@@ -1,0 +1,61 @@
+family,comparison,group,metric,effect,items,mean,sd,t_lo,t_hi,n_seeds,n_negative,boot_lo,boot_hi
+custom,tail_aware - random,head,acc,closed,1000,-0.014,,,,1,1,-0.031,0.003
+custom,tail_aware - random,head,acc,rag,1000,-0.011,,,,1,1,-0.029,0.007
+custom,tail_aware - random,head,acc,control,1000,-0.002,,,,1,1,-0.018,0.014
+custom,tail_aware - random,head,acc,rag - closed (interaction),1000,0.003,,,,1,0,-0.013,0.02
+custom,tail_aware - random,head,acc,rag - control (interaction),1000,-0.009,,,,1,1,-0.021,0.003
+custom,tail_aware - random,head,acc_raw,closed,1000,-0.013,,,,1,1,-0.031,0.004
+custom,tail_aware - random,head,acc_raw,rag,1000,-0.018,,,,1,1,-0.034,-0.002
+custom,tail_aware - random,head,acc_raw,control,1000,-0.007,,,,1,1,-0.023,0.008
+custom,tail_aware - random,head,acc_raw,rag - closed (interaction),1000,-0.005,,,,1,1,-0.019,0.01
+custom,tail_aware - random,head,acc_raw,rag - control (interaction),1000,-0.011,,,,1,1,-0.021,-0.001
+custom,tail_aware - random,head,gold_nll,closed,1000,0.05164091036481163,,,,1,0,2.5767350466929074e-05,0.10505900807656349
+custom,tail_aware - random,head,gold_nll,rag,1000,0.03861321733159322,,,,1,0,-0.015218742104532824,0.09141851936068685
+custom,tail_aware - random,head,gold_nll,control,1000,0.055755612268050515,,,,1,0,0.005366117473126707,0.10645540356574887
+custom,tail_aware - random,head,gold_nll,rag - closed (interaction),1000,-0.013027693033218397,,,,1,1,-0.038216040704318645,0.012727131910907699
+custom,tail_aware - random,head,gold_nll,rag - control (interaction),1000,-0.017142394936457285,,,,1,1,-0.03322012767632183,-0.0009294389140606033
+custom,tail_aware - random,mid,acc,closed,1000,0.024,,,,1,0,0.005,0.041
+custom,tail_aware - random,mid,acc,rag,1000,0.018,,,,1,0,0.001,0.035
+custom,tail_aware - random,mid,acc,control,1000,0.008,,,,1,0,-0.009,0.024
+custom,tail_aware - random,mid,acc,rag - closed (interaction),1000,-0.006,,,,1,1,-0.021025,0.009
+custom,tail_aware - random,mid,acc,rag - control (interaction),1000,0.01,,,,1,0,-0.002,0.023
+custom,tail_aware - random,mid,acc_raw,closed,1000,0.017,,,,1,0,0.0,0.034
+custom,tail_aware - random,mid,acc_raw,rag,1000,0.01,,,,1,0,-0.006024999999999999,0.027
+custom,tail_aware - random,mid,acc_raw,control,1000,0.012,,,,1,0,-0.004,0.028
+custom,tail_aware - random,mid,acc_raw,rag - closed (interaction),1000,-0.007,,,,1,1,-0.021,0.008
+custom,tail_aware - random,mid,acc_raw,rag - control (interaction),1000,-0.002,,,,1,1,-0.015,0.01
+custom,tail_aware - random,mid,gold_nll,closed,1000,-0.20187831200481882,,,,1,1,-0.25284641607969294,-0.14963194409798833
+custom,tail_aware - random,mid,gold_nll,rag,1000,-0.21305498301564227,,,,1,1,-0.2669675738866539,-0.16305754164687056
+custom,tail_aware - random,mid,gold_nll,control,1000,-0.19811785942195428,,,,1,1,-0.25109262485509826,-0.14468923289606084
+custom,tail_aware - random,mid,gold_nll,rag - closed (interaction),1000,-0.011176671010823475,,,,1,1,-0.04051322143387582,0.016736679861290092
+custom,tail_aware - random,mid,gold_nll,rag - control (interaction),1000,-0.014937123593688014,,,,1,1,-0.031238249999384092,0.0008999227498719965
+custom,tail_aware - random,tail,acc,closed,1000,0.029,,,,1,0,0.009,0.049
+custom,tail_aware - random,tail,acc,rag,1000,0.034,,,,1,0,0.014,0.054
+custom,tail_aware - random,tail,acc,control,1000,0.038,,,,1,0,0.018,0.057
+custom,tail_aware - random,tail,acc,rag - closed (interaction),1000,0.005,,,,1,0,-0.012,0.020024999999999862
+custom,tail_aware - random,tail,acc,rag - control (interaction),1000,-0.004,,,,1,1,-0.016,0.008
+custom,tail_aware - random,tail,acc_raw,closed,1000,0.024,,,,1,0,0.003975000000000001,0.043
+custom,tail_aware - random,tail,acc_raw,rag,1000,0.02,,,,1,0,0.001,0.039
+custom,tail_aware - random,tail,acc_raw,control,1000,0.031,,,,1,0,0.01,0.051
+custom,tail_aware - random,tail,acc_raw,rag - closed (interaction),1000,-0.004,,,,1,1,-0.019,0.012
+custom,tail_aware - random,tail,acc_raw,rag - control (interaction),1000,-0.011,,,,1,1,-0.023,0.0010249999999998637
+custom,tail_aware - random,tail,gold_nll,closed,1000,-0.34981136733169355,,,,1,1,-0.4105728199593475,-0.28557579892796153
+custom,tail_aware - random,tail,gold_nll,rag,1000,-0.3644755765716235,,,,1,1,-0.4273227100098754,-0.30272797615379105
+custom,tail_aware - random,tail,gold_nll,control,1000,-0.3624252926230431,,,,1,1,-0.4263331513674309,-0.2998445210296164
+custom,tail_aware - random,tail,gold_nll,rag - closed (interaction),1000,-0.014664209239929917,,,,1,1,-0.04322843221629038,0.014896767186857734
+custom,tail_aware - random,tail,gold_nll,rag - control (interaction),1000,-0.0020502839485804225,,,,1,1,-0.021211966958244642,0.017649724891930802
+custom,tail_aware - random,all,acc,closed,3000,0.013,,,,1,0,0.002,0.024333333333333332
+custom,tail_aware - random,all,acc,rag,3000,0.013666666666666667,,,,1,0,0.0033333333333333335,0.02434166666666662
+custom,tail_aware - random,all,acc,control,3000,0.014666666666666666,,,,1,0,0.004333333333333333,0.025
+custom,tail_aware - random,all,acc,rag - closed (interaction),3000,0.0006666666666666666,,,,1,0,-0.008666666666666666,0.01
+custom,tail_aware - random,all,acc,rag - control (interaction),3000,-0.001,,,,1,1,-0.008333333333333333,0.006
+custom,tail_aware - random,all,acc_raw,closed,3000,0.009333333333333334,,,,1,0,-0.001,0.02
+custom,tail_aware - random,all,acc_raw,rag,3000,0.004,,,,1,0,-0.006,0.013666666666666667
+custom,tail_aware - random,all,acc_raw,control,3000,0.012,,,,1,0,0.0023333333333333335,0.022333333333333334
+custom,tail_aware - random,all,acc_raw,rag - closed (interaction),3000,-0.005333333333333333,,,,1,1,-0.014666666666666666,0.0036666666666666666
+custom,tail_aware - random,all,acc_raw,rag - control (interaction),3000,-0.008,,,,1,1,-0.015,-0.0016583333333333788
+custom,tail_aware - random,all,gold_nll,closed,3000,-0.16668292299056692,,,,1,1,-0.19847192000865047,-0.13387987249132677
+custom,tail_aware - random,all,gold_nll,rag,3000,-0.17963911408522418,,,,1,1,-0.2137204351111423,-0.1480638715099409
+custom,tail_aware - random,all,gold_nll,control,3000,-0.16826251325898228,,,,1,1,-0.20113375598576602,-0.1354380222741847
+custom,tail_aware - random,all,gold_nll,rag - closed (interaction),3000,-0.012956191094657262,,,,1,1,-0.029668776763687354,0.0034844624337686952
+custom,tail_aware - random,all,gold_nll,rag - control (interaction),3000,-0.011376600826241907,,,,1,1,-0.021551602247618144,-0.0018473571122075635
