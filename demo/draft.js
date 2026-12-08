@@ -25,6 +25,20 @@ fetch('/api/draft/status').then(response => response.json()).then(data => {
   if (engineSelect.selectedOptions[0].disabled) engineSelect.value = 'formatter';
 }).catch(() => { byId('draft_model_status').textContent = 'Could not check model availability.'; });
 const examples = {
+  five_seed: {
+    title: 'Tail-Aware Data Selection for Compact Scientific Language Models',
+    problem: 'Scientific corpora contain many fewer documents in rare categories than in common categories.',
+    method: 'Train compact language models on random and tail-aware selections with five matched training seeds and approximately 60 million tokens per run. Evaluate next-token loss on the same validation split.',
+    results: 'Mean tail validation loss decreased from 3.9477 to 3.8571 with tail-aware selection. Mean overall validation loss increased from 3.6514 to 3.6677.',
+    limitations: 'The five seeds share one selected subset per strategy. Results cover one corpus, architecture and training budget, and do not measure scientific factuality.'
+  },
+  quality_finding: {
+    title: 'Quality Filtering in Compact Scientific Language Model Training',
+    problem: 'Heuristic quality filtering may change which scientific documents a compact language model sees during training.',
+    method: 'Compare quality-filtered and random data selection using five matched seeds and approximately 60 million training tokens per run.',
+    results: 'Quality selection had mean validation loss 3.6542 compared with 3.6514 for random selection; quality had lower loss in two of five seeds.',
+    limitations: 'These results do not establish that filtering can never help. The comparison uses one corpus, architecture and token budget.'
+  },
   tail_study: {
     title: 'Tail-Aware Scientific Language Model Training',
     problem: 'Scientific corpora contain many papers from popular fields and fewer papers on specialized topics. This imbalance can leave a small language model with limited exposure to rare topics during pretraining.',
@@ -51,6 +65,8 @@ const examples = {
   positive: {title:'Rare-topic Selection Study',problem:'Rare categories receive little training data.',method:'Train a 17.1M parameter model for 60M tokens.',results:'Tail-aware selection improved rare-topic loss.',limitations:''},
   missing: {title:'Logistic Regression Study',problem:'',method:'Use logistic regression with 800 training examples.',results:'',limitations:''}
 };
+byId('draft_example_choice').add(new Option('Five-seed tail trade-off (project results)', 'five_seed'));
+byId('draft_example_choice').add(new Option('Quality filtering result (project results)', 'quality_finding'));
 byId('draft_example').onclick = () => {
   const example = examples[byId('draft_example_choice').value];
   keys.forEach(key => { byId('draft_' + key).value = example[key]; });

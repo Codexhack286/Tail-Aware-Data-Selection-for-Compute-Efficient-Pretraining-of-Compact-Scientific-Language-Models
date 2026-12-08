@@ -7,7 +7,7 @@ from typing import Literal
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse, JSONResponse
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'src'))
@@ -178,9 +178,57 @@ class GenerationRequest(BaseModel):
     top_p: float = Field(default=.95, gt=0, le=1)
     sample_seed: int = 42
 
+
+class PredictionRequest(BaseModel):
+    text: str = Field(max_length=4000)
+    seed: int = Field(default=42, ge=42, le=46)
+    strategy: Literal['random', 'quality', 'diversity', 'tail_aware', 'tail_only'] = 'tail_aware'
+    comparison_strategy: Literal['random', 'quality', 'diversity', 'tail_aware', 'tail_only'] = 'random'
+
+    @field_validator('text')
+    @classmethod
+    def nonempty(cls, value):
+        if not value.strip():
+            raise ValueError('Enter a passage.')
+        return value
+
+
+@app.post('/api/prediction-explorer')
+def prediction_explorer(request: PredictionRequest):
+    import torch
+    from model import GPT
+    from prediction_explorer import inspect_text
+    from tokenizers import Tokenizer
+
+    paths = {name: ROOT / 'runs' / name / f'seed{request.seed}' / 'ckpt_best.pt'
+             for name in (request.strategy, request.comparison_strategy)}
+    missing = [name for name, path in paths.items() if not path.is_file()]
+    if missing:
+        raise HTTPException(status_code=503, detail=f"Missing checkpoints: {', '.join(missing)}")
+    try:
+        tok = Tokenizer.from_file(str(ROOT / 'tokenizer' / 'tokenizer.json'))
+        if not 2 <= len(tok.encode(request.text, add_special_tokens=False).ids) <= 128:
+            raise ValueError('Enter a passage of 2 to 128 tokens.')
+        results = {}
+        for name, path in paths.items():
+            model, _ = GPT.from_checkpoint(path)
+            model.to(torch.device('cuda' if torch.cuda.is_available() else 'cpu'))
+            results[name] = inspect_text(model, tok, request.text)
+            del model
+        return {'seed': request.seed, 'strategy': request.strategy, 'models': results}
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    except (OSError, RuntimeError, KeyError) as exc:
+        raise HTTPException(status_code=500, detail=f'Prediction failed: {exc}') from exc
+
 @app.get('/')
 def index():
     return FileResponse(ROOT / 'demo' / 'index.html')
+
+
+@app.get('/prediction_explorer.js')
+def prediction_explorer_script():
+    return FileResponse(ROOT / 'demo' / 'prediction_explorer.js', media_type='text/javascript')
 
 @app.get('/api/results')
 def results():
